@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindDrop – Acalma a Tua Mente em Minutos, Não em Meses</title>
+<meta name="description" content="O Sistema de Reset Mental de 7 Minutos: técnicas baseadas na ciência para eliminar a ansiedade, silenciar o pensamento excessivo e recuperar a clareza mental — download imediato.">
+<meta name="keywords" content="alívio do stress, ajuda para ansiedade, clareza mental, overthinking, mindfulness, recuperação do burnout, foco, mente calma, ebook ansiedade, gestão do stress">
+<meta property="og:title" content="MindDrop – Acalma a Tua Mente em Minutos, Não em Meses">
+<meta property="og:description" content="O Sistema de Reset Mental de 7 Minutos combate a ansiedade rapidamente. Sem experiência necessária. Download imediato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://gumroad.com/js/gumroad.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --sage: #4a7c59;
+    --sage-light: #6a9e78;
+    --sage-pale: #e8f0eb;
+    --sand: #f5f0e8;
+    --sand-deep: #e8dfc8;
+    --ink: #1a1a14;
+    --ink-mid: #3d3d30;
+    --ink-muted: #6b6b55;
+    --cream: #fdfaf4;
+    --accent: #c94f2e;
+    --accent-warm: #e8a87c;
+    --white: #ffffff;
+    --radius: 4px;
+    --radius-lg: 12px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* TOPBAR */
+  .topbar {
+    background: var(--ink);
+    color: var(--cream);
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    font-weight: 400;
+  }
+  .topbar strong { color: var(--accent-warm); }
+
+  /* NAV */
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: var(--cream);
+    border-bottom: 1px solid var(--sand-deep);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .logo {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }
+  .logo span { color: var(--sage); }
+  .nav-cta {
+    background: var(--sage);
+    color: var(--white);
+    padding: 10px 22px;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .nav-cta:hover { background: var(--sage-light); transform: translateY(-1px); }
+
+  /* HERO */
+  .hero {
+    background: var(--ink);
+    color: var(--cream);
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 24px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 40% at 50% 0%, rgba(74,124,89,0.25) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 80% 100%, rgba(201,79,46,0.1) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(74,124,89,0.25);
+    border: 1px solid rgba(74,124,89,0.5);
+    color: #9ecfaa;
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    animation: fadeUp 0.6s ease both;
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(36px, 7vw, 72px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin-bottom: 24px;
+    animation: fadeUp 0.7s 0.1s ease both;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--accent-warm);
+  }
+  .hero-sub {
+    font-size: clamp(16px, 2.5vw, 20px);
+    color: rgba(253,250,244,0.7);
+    max-width: 540px;
+    margin: 0 auto 44px;
+    font-weight: 300;
+    line-height: 1.7;
+    animation: fadeUp 0.7s 0.2s ease both;
+  }
+  .hero-cta-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    animation: fadeUp 0.7s 0.3s ease both;
+  }
+  .btn-primary {
+    background: var(--sage);
+    color: var(--white);
+    padding: 18px 40px;
+    border-radius: 100px;
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: 0 4px 24px rgba(74,124,89,0.35);
+  }
+  .btn-primary:hover { background: var(--sage-light); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(74,124,89,0.45); }
+  .hero-trust {
+    font-size: 13px;
+    color: rgba(253,250,244,0.45);
+    letter-spacing: 0.02em;
+  }
+  .hero-social-proof {
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    animation: fadeUp 0.7s 0.4s ease both;
+  }
+  .proof-pill {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 10px 20px;
+    border-radius: 100px;
+    font-size: 13px;
+    color: rgba(253,250,244,0.7);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .proof-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--sage-light); flex-shrink: 0; }
+
+  /* SECTION BASE */
+  section { padding: 80px 24px; }
+  .container { max-width: 680px; margin: 0 auto; }
+  .container-wide { max-width: 960px; margin: 0 auto; }
+
+  /* PAIN SECTION */
+  .pain { background: var(--sand); }
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+  .pain h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(28px, 5vw, 44px);
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.25;
+    margin-bottom: 32px;
+    color: var(--ink);
+  }
+  .pain-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+  .pain-list li {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    font-size: 16px;
+    color: var(--ink-mid);
+    line-height: 1.6;
+  }
+  .pain-check {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--sand-deep);
+    border: 1.5px solid #c4b89a;
+    flex-shrink: 0;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: var(--ink-muted);
+  }
+  .pain-close {
+    background: var(--cream);
+    border-left: 3px solid var(--accent);
+    padding: 20px 24px;
+    border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
+  /* SOLUTION */
+  .solution { background: var(--cream); }
+  .solution h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(28px, 5vw, 44px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+  }
+  .solution h2 span { color: var(--sage); }
+  .solution p { font-size: 17px; color: var(--ink-mid); line-height: 1.75; margin-bottom: 16px; }
+  .no-bs-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 28px 0;
+  }
+  .no-bs-list li {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 15px;
+    color: var(--ink-mid);
+  }
+  .no-bs-list li::before {
+    content: '✓';
+    color: var(--sage);
+    font-weight: 700;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  /* PRODUCT */
+  .product { background: var(--ink); color: var(--cream); }
+  .product-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .product h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+  .product-subtitle {
+    color: rgba(253,250,244,0.6);
+    font-size: 15px;
+    margin-bottom: 32px;
+    line-height: 1.65;
+  }
+  .product-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 36px;
+  }
+  .product-features li {
+    display: flex;
+    gap: 12px;
+    font-size: 15px;
+    color: rgba(253,250,244,0.85);
+    line-height: 1.5;
+  }
+  .feat-icon {
+    color: var(--accent-warm);
+    font-size: 16px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .price-block {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    text-align: center;
+  }
+  .price-was {
+    font-size: 14px;
+    color: rgba(253,250,244,0.4);
+    text-decoration: line-through;
+    margin-bottom: 4px;
+  }
+  .price-now {
+    font-family: 'Fraunces', serif;
+    font-size: 52px;
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .price-label {
+    font-size: 13px;
+    color: rgba(253,250,244,0.5);
+    margin-bottom: 24px;
+  }
+  .price-guarantee {
+    font-size: 12px;
+    color: rgba(253,250,244,0.45);
+    margin-top: 16px;
+  }
+  .ebook-mock {
+    background: linear-gradient(135deg, var(--sage) 0%, #2d5e3f 100%);
+    border-radius: var(--radius-lg);
+    padding: 40px 32px;
+    text-align: center;
+    position: relative;
+    box-shadow: 20px 20px 0px rgba(0,0,0,0.3);
+  }
+  .ebook-mock-title {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+  .ebook-mock-sub {
+    font-size: 13px;
+    color: rgba(253,250,244,0.65);
+    margin-bottom: 28px;
+  }
+  .ebook-divider { height: 1px; background: rgba(255,255,255,0.15); margin: 20px 0; }
+  .ebook-chapters {
+    text-align: left;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .ebook-chapters li {
+    font-size: 12px;
+    color: rgba(253,250,244,0.7);
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .ch-num {
+    background: rgba(255,255,255,0.15);
+    border-radius: 3px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    flex-shrink: 0;
+    font-weight: 500;
+  }
+
+  /* BENEFITS */
+  .benefits { background: var(--sage-pale); }
+  .benefits h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 48px;
+    text-align: center;
+  }
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  .benefit-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    border: 1px solid rgba(74,124,89,0.15);
+  }
+  .benefit-icon {
+    font-size: 28px;
+    margin-bottom: 14px;
+    display: block;
+  }
+  .benefit-card h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--ink);
+  }
+  .benefit-card p {
+    font-size: 14px;
+    color: var(--ink-muted);
+    line-height: 1.6;
+  }
+
+  /* TESTIMONIALS */
+  .testimonials { background: var(--cream); }
+  .testimonials h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 400;
+    font-style: italic;
+    margin-bottom: 48px;
+    text-align: center;
+    color: var(--ink);
+  }
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .testi-card {
+    background: var(--sand);
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    border: 1px solid var(--sand-deep);
+  }
+  .stars { color: #d4a017; font-size: 14px; margin-bottom: 14px; letter-spacing: 2px; }
+  .testi-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--ink-mid);
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+  .testi-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .testi-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--white);
+    flex-shrink: 0;
+  }
+  .testi-name { font-size: 14px; font-weight: 500; color: var(--ink); }
+  .testi-loc { font-size: 12px; color: var(--ink-muted); }
+
+  /* URGENCY STRIP */
+  .urgency {
+    background: var(--accent);
+    color: var(--white);
+    padding: 32px 24px;
+    text-align: center;
+  }
+  .urgency p {
+    font-size: clamp(16px, 3vw, 22px);
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    max-width: 600px;
+    margin: 0 auto 20px;
+    line-height: 1.45;
+  }
+  .urgency .btn-light {
+    background: var(--white);
+    color: var(--accent);
+    padding: 14px 36px;
+    border-radius: 100px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.15s;
+  }
+  .urgency .btn-light:hover { transform: translateY(-2px); }
+
+  /* UPSELL */
+  .upsell { background: var(--sand); }
+  .upsell h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+  .upsell-sub { text-align: center; font-size: 16px; color: var(--ink-muted); margin-bottom: 44px; }
+  .upsell-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  .upsell-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    border: 1px solid var(--sand-deep);
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .upsell-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+  .upsell-card.featured { border: 2px solid var(--sage); }
+  .upsell-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--sage);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 14px;
+    border-radius: 100px;
+    white-space: nowrap;
+    letter-spacing: 0.04em;
+  }
+  .upsell-card h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--ink);
+  }
+  .upsell-card p { font-size: 14px; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px; }
+  .upsell-price { font-size: 22px; font-weight: 700; color: var(--sage); }
+  .upsell-price span { font-size: 13px; font-weight: 400; color: var(--ink-muted); text-decoration: line-through; margin-left: 6px; }
+
+  /* FINAL CTA */
+  .final-cta {
+    background: var(--ink);
+    color: var(--cream);
+    text-align: center;
+    padding: 100px 24px;
+  }
+  .final-cta h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(32px, 6vw, 58px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+  }
+  .final-cta h2 em { font-style: italic; color: var(--accent-warm); }
+  .final-cta p {
+    font-size: 17px;
+    color: rgba(253,250,244,0.6);
+    max-width: 480px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+  }
+
+  /* FOOTER */
+  footer {
+    background: #111107;
+    color: rgba(253,250,244,0.4);
+    text-align: center;
+    padding: 28px 24px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  footer a { color: rgba(253,250,244,0.4); text-decoration: underline; }
+  footer .footer-logo {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: rgba(253,250,244,0.6);
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  /* GUMROAD OVERRIDE */
+  a.gumroad-button { all: unset !important; cursor: pointer !important; }
+  a.gumroad-button.btn-primary { background: var(--sage) !important; color: var(--white) !important; padding: 18px 40px !important; border-radius: 100px !important; font-size: 17px !important; font-weight: 500 !important; display: inline-block !important; box-shadow: 0 4px 24px rgba(74,124,89,0.35) !important; }
+  a.gumroad-button.nav-cta { background: var(--sage) !important; color: #fff !important; }
+  a.gumroad-button.btn-light { background: var(--white) !important; color: var(--accent) !important; padding: 14px 36px !important; border-radius: 100px !important; font-size: 16px !important; font-weight: 500 !important; display: inline-block !important; }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* RESPONSIVE */
+  @media (max-width: 680px) {
+    nav { padding: 16px 20px; }
+    .product-inner { grid-template-columns: 1fr; gap: 40px; }
+    .ebook-mock { order: -1; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  Oferta limitada: <strong>67% de desconto só hoje</strong> — Download digital imediato, sem esperas
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Mind<span>Drop</span></div>
+  <a class="gumroad-button nav-cta" href="https://duarter88.gumroad.com/l/xdllim?_gl=1*1e5ciqc*_ga*NjU0OTk0OTIuMTc1Mjg4NzQ5OA..*_ga_6LJN6D94N6*czE3NzM4NTI4NjgkbzIkZzEkdDE3NzM4NTYwOTEkajQxJGwwJGgw" style="background:var(--sage);color:#fff;padding:10px 22px;border-radius:100px;font-size:14px;font-weight:500;text-decoration:none;">Acesso Imediato →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div style="position:relative;z-index:1;width:100%;">
+    <div class="hero-badge">O Sistema de Reset Mental de 7 Minutos</div>
+    <h1>Acalma a Tua Mente<br>em <em>Minutos,</em><br>Não em Meses</h1>
+    <p class="hero-sub">Elimina a ansiedade, silencia o ruído mental e sente-te finalmente no controlo — com uma prática diária simples que demora menos do que um café.</p>
+    <div class="hero-cta-group">
+      <a class="gumroad-button btn-primary" href="https://duarter88.gumroad.com/l/xdllim?_gl=1*1e5ciqc*_ga*NjU0OTk0OTIuMTc1Mjg4NzQ5OA..*_ga_6LJN6D94N6*czE3NzM4NTI4NjgkbzIkZzEkdDE3NzM4NTYwOTEkajQxJGwwJGgw">⬇ Acesso Imediato Agora</a>
+      <span class="hero-trust">PDF + Áudio — Download Imediato · Apenas 17€</span>
+    </div>
+    <div class="hero-social-proof">
+      <div class="proof-pill"><span class="proof-dot"></span> +12.400 leitores</div>
+      <div class="proof-pill"><span class="proof-dot"></span> ★★★★★ 4,9/5</div>
+      <div class="proof-pill"><span class="proof-dot"></span> Garantia 30 dias</div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section class="pain">
+  <div class="container reveal">
+    <p class="section-label">Soa familiar?</p>
+    <h2>"Estou esgotado — mas o meu cérebro não para."</h2>
+    <ul class="pain-list">
+      <li><span class="pain-check">✗</span>Acordas já ansioso antes do dia sequer começar</li>
+      <li><span class="pain-check">✗</span>Os pensamentos disparam à noite, a repetir conversas, a preocupar-te com o amanhã</li>
+      <li><span class="pain-check">✗</span>Tentas concentrar-te mas a mente divaga — vezes sem conta</li>
+      <li><span class="pain-check">✗</span>Sentes-te irritável e à beira do limite, como se estivesses sempre a correr no vazio</li>
+      <li><span class="pain-check">✗</span>Já experimentaste apps de meditação, vídeos de respiração, conselhos de amigos — e nada resultou</li>
+    </ul>
+    <div class="pain-close">
+      Isto não é falta de força de vontade. Não é um defeito de carácter. O teu sistema nervoso está preso em modo de alerta — e há uma saída que não exige anos de terapia nem meditação de uma hora por dia.
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution">
+  <div class="container reveal">
+    <p class="section-label">A mudança</p>
+    <h2>E se a calma fosse uma <span>competência que aprendes</span> numa semana?</h2>
+    <p>A MindDrop foi criada para quem não tem tempo para rotinas de bem-estar complicadas. Cada técnica do Sistema de Reset Mental de 7 Minutos foi concebida para funcionar rapidamente — a meio de um dia agitado, na secretária, antes de uma reunião, ou às 2h da manhã quando a ansiedade dispara.</p>
+    <p>Sem experiência prévia. Sem equipamento especial. Sem rodeios. Só ferramentas práticas, com base científica, que podes usar de imediato.</p>
+    <ul class="no-bs-list">
+      <li>Funciona mesmo que já tenhas falhado com a meditação antes</li>
+      <li>Encaixa em qualquer horário — 7 minutos é tudo o que precisas</li>
+      <li>Sem apps caras, subscrições ou cursos</li>
+      <li>Baseado em neurociência, escrito numa linguagem simples</li>
+      <li>Resultados que sentes logo na primeira sessão</li>
+    </ul>
+    <a class="gumroad-button btn-primary" href="https://duarter88.gumroad.com/l/xdllim?_gl=1*1e5ciqc*_ga*NjU0OTk0OTIuMTc1Mjg4NzQ5OA..*_ga_6LJN6D94N6*czE3NzM4NTI4NjgkbzIkZzEkdDE3NzM4NTYwOTEkajQxJGwwJGgw" style="display:inline-block;">Começa Hoje →</a>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section class="product" id="product">
+  <div class="container-wide">
+    <div class="product-inner reveal">
+      <!-- LEFT -->
+      <div>
+        <p class="section-label" style="color:rgba(253,250,244,0.5)">O que recebes</p>
+        <h2>O Sistema de Reset Mental de 7 Minutos</h2>
+        <p class="product-subtitle">Um guia digital completo com tudo o que precisas para reprogramar a tua resposta ao stress e construir uma calma mental duradoura — a começar esta noite.</p>
+        <ul class="product-features">
+          <li><span class="feat-icon">◈</span>O "Protocolo de 7 Minutos" — a tua rotina diária de reset da ansiedade</li>
+          <li><span class="feat-icon">◈</span>O Interruptor do Overthinking — para o espiral de pensamentos a meio</li>
+          <li><span class="feat-icon">◈</span>Reset de Emergência de 3 Respirações para momentos de pânico</li>
+          <li><span class="feat-icon">◈</span>O "Método Âncora" para te recentrares durante o stress em segundos</li>
+          <li><span class="feat-icon">◈</span>Um plano de arranque de 7 dias que podes começar agora mesmo</li>
+          <li><span class="feat-icon">◈</span>Bónus: Guia Áudio de Reset do Sono (sessão guiada de 15 min)</li>
+        </ul>
+        <div class="price-block" id="get-access">
+          <div class="price-was">Preço normal: 47€</div>
+          <div class="price-now">17€</div>
+          <div class="price-label">Pagamento único · Acesso imediato para sempre</div>
+          <a class="gumroad-button btn-primary" href="https://duarter88.gumroad.com/l/xdllim?_gl=1*1e5ciqc*_ga*NjU0OTk0OTIuMTc1Mjg4NzQ5OA..*_ga_6LJN6D94N6*czE3NzM4NTI4NjgkbzIkZzEkdDE3NzM4NTYwOTEkajQxJGwwJGgw" style="width:100%;text-align:center;display:block;font-size:16px;">⬇ Acesso Imediato Agora</a>
+          <div class="price-guarantee">🔒 Garantia de reembolso de 30 dias · Sem perguntas</div>
+        </div>
+      </div>
+      <!-- RIGHT: Ebook Mock -->
+      <div class="ebook-mock">
+        <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(253,250,244,0.5);margin-bottom:12px;">Guia Digital MindDrop</div>
+        <div class="ebook-mock-title">O Sistema de Reset<br>Mental de 7 Minutos</div>
+        <div class="ebook-mock-sub">O teu guia completo para a calma mental</div>
+        <div class="ebook-divider"></div>
+        <ul class="ebook-chapters">
+          <li><span class="ch-num">1</span>Porque é que o teu cérebro fica preso em modo stress</li>
+          <li><span class="ch-num">2</span>O Protocolo de Reset Diário de 7 Minutos</li>
+          <li><span class="ch-num">3</span>Como parar o overthinking de vez</li>
+          <li><span class="ch-num">4</span>Técnicas de respiração que realmente funcionam</li>
+          <li><span class="ch-num">5</span>A Âncora da Ansiedade — a tua ferramenta de emergência</li>
+          <li><span class="ch-num">6</span>Construir controlo emocional duradouro</li>
+          <li><span class="ch-num">7</span>O teu plano de 7 dias para a calma</li>
+          <li><span class="ch-num">★</span>Bónus: Guia Áudio de Reset do Sono</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+  <div class="container-wide reveal">
+    <h2>O que muda quando o usas</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon">🧠</span>
+        <h3>A ansiedade baixa rapidamente</h3>
+        <p>O reset de 3 respirações funciona em menos de um minuto. A maioria dos leitores sente-se mais calma logo na primeira sessão.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🎯</span>
+        <h3>Foco mais nítido</h3>
+        <p>Quando o ruído mental acalma, a capacidade de concentração regressa naturalmente — sem truques artificiais.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🌙</span>
+        <h3>Dormir como antigamente</h3>
+        <p>O guia áudio de reset do sono ajuda-te a adormecer mais depressa e a acordar sem aquela sensação pesada de ansiedade.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">❤️</span>
+        <h3>Equilíbrio emocional</h3>
+        <p>Deixa de reagir a partir do stress. Sente-te no controlo das tuas respostas pela primeira vez em anos.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">⚡</span>
+        <h3>Mais energia</h3>
+        <p>O stress crónico é esgotante. Quando o sistema nervoso acalma, a tua energia natural regressa.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🔁</span>
+        <h3>Um hábito que fica</h3>
+        <p>7 minutos. Só isso. Pensado para caber na vida real — para que o faças mesmo, todos os dias.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container-wide reveal">
+    <h2>"Não acreditei que algo tão simples pudesse realmente funcionar."</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Comprei isto meio cética. Ao terceiro dia reparei que já não acordava com aquele nó no peito. Já experimentei apps e vídeos no YouTube mas nada resultou como isto. É simples da melhor maneira."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#4a7c59;">SA</div>
+          <div>
+            <div class="testi-name">Sara A.</div>
+            <div class="testi-loc">Lisboa, Portugal</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"O stress do trabalho deixou-me completamente em burnout. Um colega enviou-me isto e pensei que era mais uma coisa genérica de bem-estar — não é. Só a secção do overthinking valeu muito mais do que os 17€."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#185fa5;">MR</div>
+          <div>
+            <div class="testi-name">Miguel R.</div>
+            <div class="testi-loc">Porto, Portugal</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Vou ser honesta — chorei um pouco ao ler o capítulo 3 porque alguém finalmente explicou o que se passava no meu cérebro sem me fazer sentir partida. Comecei o plano de 7 dias e já estou a dormir melhor."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#993556;">JL</div>
+          <div>
+            <div class="testi-name">Joana L.</div>
+            <div class="testi-loc">Braga, Portugal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- URGENCY STRIP -->
+<div class="urgency reveal">
+  <p>"Cada dia que esperas é mais um dia em que o stress manda em ti. Mereces sentir-te calmo — e começa com uma pequena decisão."</p>
+  <a class="gumroad-button btn-light" href="https://duarter88.gumroad.com/l/xdllim?_gl=1*1e5ciqc*_ga*NjU0OTk0OTIuMTc1Mjg4NzQ5OA..*_ga_6LJN6D94N6*czE3NzM4NTI4NjgkbzIkZzEkdDE3NzM4NTYwOTEkajQxJGwwJGgw">Começa Hoje — 17€ Pagamento Único</a>
+</div>
+
+<!-- UPSELL -->
+<section class="upsell">
+  <div class="container-wide reveal">
+    <h2>Eleva o teu nível de calma</h2>
+    <p class="upsell-sub">Adiciona estes à tua compra e fica com o kit completo MindDrop</p>
+    <div class="upsell-grid">
+      <div class="upsell-card">
+        <h3>Guia Base</h3>
+        <p>O Sistema de Reset Mental de 7 Minutos — PDF com plano de 7 dias e todas as técnicas.</p>
+        <div class="upsell-price">17€</div>
+      </div>
+      <div class="upsell-card featured">
+        <div class="upsell-badge">Mais Popular</div>
+        <h3>Pack Completo</h3>
+        <p>Guia Base + Áudio Reset do Sono + Calendário de 30 Dias + PDF de Prompts de Journaling.</p>
+        <div class="upsell-price">37€ <span>94€</span></div>
+      </div>
+      <div class="upsell-card">
+        <h3>Áudio Premium</h3>
+        <p>Versão áudio completa do guia + 3 gravações de sessões guiadas + faixa bónus de reset matinal.</p>
+        <div class="upsell-price">27€ <span>67€</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container reveal">
+    <h2>A tua mente merece<br><em>mais do que isto.</em></h2>
+    <p>Já há tempo demais que vives a correr a funcionar no limite. Em 7 minutos por dia, isso muda. Começa esta noite.</p>
+    <a class="gumroad-button btn-primary" href="https://duarter88.gumroad.com/l/xdllim?_gl=1*1e5ciqc*_ga*NjU0OTk0OTIuMTc1Mjg4NzQ5OA..*_ga_6LJN6D94N6*czE3NzM4NTI4NjgkbzIkZzEkdDE3NzM4NTYwOTEkajQxJGwwJGgw" style="font-size:18px;padding:20px 48px;">⬇ Acesso Imediato — 17€</a>
+    <p style="margin-top:20px;font-size:13px;color:rgba(253,250,244,0.35);">Garantia de reembolso de 30 dias · Sem perguntas · Download PDF imediato</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">MindDrop</span>
+  <p>© 2025 MindDrop Digital. Todos os direitos reservados.</p>
+  <p style="margin-top:8px;">
+    <a href="#">Política de Privacidade</a> · <a href="#">Termos de Serviço</a> · <a href="#">Contacto</a>
+  </p>
+  <p style="margin-top:12px;max-width:500px;margin-left:auto;margin-right:auto;font-size:11px;line-height:1.7;">
+    Os resultados podem variar. Este produto é apenas para fins informativos e não substitui aconselhamento médico ou psicológico profissional. Se estiveres a experienciar ansiedade severa ou outros problemas de saúde mental, consulta um profissional qualificado.
+  </p>
+</footer>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+}, { threshold: 0.12 });
+reveals.forEach(r => observer.observe(r));
+</script>
+</body>
+</html>
